@@ -1,0 +1,29 @@
+<div class="container" shape="circle">
+    <stack class="full-screen">
+        <slider
+                ref="crownProxy"
+                class="proxy-slider"
+                min="0" max="6"
+                onchange="handleCrownChange">
+        </slider>
+
+        <div class="game-layer">
+            <text class="title">Select Box</text>
+
+            <div class="box-row">
+                <div class="cell"
+                     style="border-color: {{ selectedBoxIndex === 0 ? '#007DFF' : '#FFFFFF' }};"
+                     onclick="selectBox(0)">
+                    <text class="cell-text">{{ valueBox0 === 0 ? '' : valueBox0 }}</text>
+                </div>
+                <div class="cell"
+                     style="border-color: {{ selectedBoxIndex === 1 ? '#007DFF' : '#FFFFFF' }};"
+                     onclick="selectBox(1)">
+                    <text class="cell-text">{{ valueBox1 === 0 ? '' : valueBox1 }}</text>
+                </div>
+            </div>
+
+            <text class="hint">Rotate Crown to change value</text>
+        </div>
+    </stack>
+</div>
