@@ -2,7 +2,7 @@
 
 # How to Use Crown
 
-This codelab demonstrates how to implement hardware-level interactions on Huawei Lite wearable devices. You’ll learn how to bind the Digital Crown (Rotating Crown) to UI components and provide Haptic Feedback (vibration) using the Lite Wearable JavaScript framework.
+This codelab demonstrates how to implement hardware-level interactions on Huawei SportWatch devices. You’ll learn how to bind the Digital Crown (Rotating Crown) to UI components and provide Haptic Feedback (vibration) using the SportWatch JavaScript framework.
 
 # Preview
 
